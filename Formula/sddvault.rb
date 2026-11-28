@@ -1,28 +1,28 @@
 class Sddvault < Formula
   desc "Command-line tool for SDD Vault, the hosted store for Spec Driven Development"
   homepage "https://sddvault.com"
-  version "1.5.1"
+  version "1.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://get.sddvault.com/releases/1.5.1/sddvault-1.5.1-aarch64-apple-darwin.tar.gz"
-      sha256 "5a3f0c380a4a6b5d599ac7839755df8795da294699849d936831a57e03242512"
+      url "https://get.sddvault.com/releases/1.6.0/sddvault-1.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "de82a0e5b0b02d148513b203927fff6b7d585debde4b317478aefa9b4ff76e44"
     end
     on_intel do
-      url "https://get.sddvault.com/releases/1.5.1/sddvault-1.5.1-x86_64-apple-darwin.tar.gz"
-      sha256 "2529f80785b6f83e2195328d4f69e147e17c572e95838adc5a120217bca46887"
+      url "https://get.sddvault.com/releases/1.6.0/sddvault-1.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "57ccdf54a0e5dcf6d3e559542016f8184b87ecba0c8f26c7dc906c82797d6ef7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://get.sddvault.com/releases/1.5.1/sddvault-1.5.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dd69fa3d076764380edac0709b5199c2c19454260e3c24e9cea5e580649a3506"
+      url "https://get.sddvault.com/releases/1.6.0/sddvault-1.6.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d446ce86d81cd9704c3517858f62b611dc657f778659685f4c66d2d318c859b1"
     end
     on_intel do
-      url "https://get.sddvault.com/releases/1.5.1/sddvault-1.5.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c42cc68c89c61e9781abb947e1d875a335608cbfa8308c92d722eae6cac3f387"
+      url "https://get.sddvault.com/releases/1.6.0/sddvault-1.6.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0a4cb48f4835a0fb0f246fde65273f759dda2d35322d4a4fd7e8ad637df4f320"
     end
   end
 
